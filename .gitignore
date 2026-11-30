@@ -1,0 +1,18 @@
+# Данные: 455 МБ, в репозиторий не кладём (GitHub не примет файл больше 25 МБ).
+# Ссылка на датасет — в README.md.
+data/dst-3.0_16_1_hh_database.csv
+data/*.csv
+# Небольшой файл с курсами валют нужен для запуска — его оставляем.
+!data/ExchangeRates.csv
+
+# Служебные файлы Jupyter и Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.log
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Папку charts/ намеренно не игнорируем: это копии графиков для GitHub
